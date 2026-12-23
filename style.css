@@ -255,13 +255,9 @@ body {
   border-radius: 50%;
   margin-bottom: 16px;
 }
-.nav-link {
-    font-size: 16px;
-    font-weight: 400;
-}
-
+.nav-link,
 .nav-link--large {
-    font-size: 20px;
-    font-weight: 700;
+    font-size: 16px !important;
+    font-weight: 700 !important;
 }
 
