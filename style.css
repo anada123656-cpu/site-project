@@ -260,4 +260,19 @@ body {
     font-size: 16px !important;
     font-weight: 700 !important;
 }
+html {
+    scroll-behavior: smooth;
+}
+
+.nav-link,
+.nav-link--large {
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+.nav-link:hover,
+.nav-link--large:hover {
+    transform: translateY(-3px);
+    color: #5c3a21 !important;
+}
 
